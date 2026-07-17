@@ -1,0 +1,6 @@
+# 复制为 local.properties 后按本机实际路径修改。
+sdk.dir=D:/ProgramData/Android/SDK
+# 可选；省略时自动使用当前用户的 ~/.android/debug.keystore。
+# debug.keystore=C:/Users/your-name/.android/debug.keystore
+# 可选；系统临时目录包含中文时，请指定一个纯英文临时构建路径。
+# mumu.stage.dir=C:/Temp/mumu-smali-build

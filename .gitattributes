@@ -1,0 +1,8 @@
+# Apktool output is a byte-for-byte packaging input; never normalize its line endings.
+app/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+
+# Keep executable and wrapper support files predictable across platforms.
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+gradle/wrapper/*.jar -text
+tools/*.jar -text

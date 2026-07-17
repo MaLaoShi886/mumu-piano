@@ -1,0 +1,19 @@
+# Local machine and generated build state
+/.gradle/
+/.idea/
+/.kotlin/
+*.iml
+/build/
+/app/build/
+/app/dist/
+/local.properties
+
+# This public repository intentionally contains only Apktool/Smali packaging inputs.
+*.md
+/Server/
+/kotlinApp/
+/app/src/
+/tools/apply-readable-class-names.ps1
+/.agents/
+/.codex/
+/.verification/

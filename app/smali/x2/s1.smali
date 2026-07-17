@@ -1,0 +1,111 @@
+.class public final Lx2/s1;
+.super Ln8/l;
+.source "r8-map-id-cac12f87a838e39a6ef03cb3c73399ee5b678b260d732561fc56c2b7cf5826b3"
+
+# interfaces
+.implements Lm8/a;
+
+
+# static fields
+.field public static final f:Lx2/s1;
+
+.field public static final g:Lx2/s1;
+
+
+# instance fields
+.field public final synthetic e:I
+
+
+# direct methods
+.method static synthetic constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lx2/s1;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    invoke-direct {v0, v1, v2}, Lx2/s1;-><init>(II)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lx2/s1;->f:Lx2/s1;
+
+    .line 9
+    .line 10
+    new-instance v0, Lx2/s1;
+
+    .line 11
+    .line 12
+    const/4 v2, 0x1
+
+    .line 13
+    invoke-direct {v0, v1, v2}, Lx2/s1;-><init>(II)V
+
+    .line 14
+    .line 15
+    .line 16
+    sput-object v0, Lx2/s1;->g:Lx2/s1;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public synthetic constructor <init>(II)V
+    .locals 0
+
+    .line 1
+    iput p2, p0, Lx2/s1;->e:I
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p1}, Ln8/l;-><init>(I)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic b()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lx2/s1;->e:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 v0, 0x0
+
+    .line 7
+    return-object v0
+
+    .line 8
+    :pswitch_0
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 9
+    .line 10
+    return-object v0
+
+    .line 11
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
